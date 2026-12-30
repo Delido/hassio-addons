@@ -14,7 +14,9 @@ Erste lauffähige Version: API (Anfrage/Entscheidung/Polling/Events) + Web-Dashb
 2. Danach erscheint „RunAsAdmin Server" im Store.
 3. Installieren → in den **Konfiguration**-Optionen `pc_token` (ein langes
    Zufallsgeheimnis) und optional `notify_service` (z. B. `mobile_app_dein_handy`)
-   setzen → Starten.
+   setzen → Starten. Für das Raycast-Plugin zusätzlich `parent_token`, ein **anderes**
+   Zufallsgeheimnis: `pc_token` liegt auf den Kinder-PCs und gibt nichts frei.
+   Ohne `dashboard_pin` geht das Dashboard nur über die HA-Seitenleiste, nicht über Port 8099.
 4. Das Dashboard öffnet sich über das Seitenleisten-Panel (Ingress).
 
 ## API (die Kinder-PCs rufen auf)
